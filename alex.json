@@ -1,18 +1,18 @@
 {
   "items": [
     {
-      "name": "Kartoffel-Lauch-Cremesuppe",
-      "description": "I hausgemacht | Sahne I geröstetes Baguette",
-      "price": "7,90"
+      "name": "Gemüsegratin",
+      "description": "Brokkoli I Karotten I Paprika I mit Käse überbacken I Beilagensalat",
+      "price": "8,90"
     },
     {
-      "name": "Hähnchenbrust in Tomaten-Sahne-Soße",
-      "description": "Hähnchen I Tomaten-Sahnesoße I Basmatireis I frisches Gemüse",
+      "name": "Hähnchenbrust in Champignonrahmsoße",
+      "description": "Hähnchenbrust I Champiognonrahmsoße I Butter I Spätzle I Beilagensalat",
       "price": "10,90"
     },
     {
-      "name": "Pasta Riviera",
-      "description": "Penne I saftige Garnelen I cremige Knoblauch-Sahnesoße",
+      "name": "Cordon Bleu mit Kartoffelspalten",
+      "description": "Cordon Bleu I mit Käse und Schinken gefüllt I Kartoffelspalten I Kräuterquark",
       "price": "11,90"
     }
   ]
