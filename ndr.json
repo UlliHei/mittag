@@ -2,53 +2,20 @@
   "source": "NDR Kasino Hamburg-Rothenbaum",
   "url": "https://www.ndr.de/speiseplan",
   "days": {
-    "Montag": {
-      "date": "30.11.2026",
-      "items": [
-        {
-          "category": "Studio 1",
-          "info": "vegetarisch",
-          "name": "Senfeier zwei gekochte Eier mit Senfsauce,, Salzkartoffel und Rote Bete",
-          "price_ndr": "3,65",
-          "price_external": "5,90"
-        },
-        {
-          "category": "Studio 2 \"gluten- und laktosefrei\"",
-          "info": "vegan",
-          "name": "Bunte Kohlpfanne mit Weißkohl, Spitzkohl und Wirsing dazu Mojo Verde(Knobi) und Ofenkartoffeln",
-          "price_ndr": "5,40",
-          "price_external": "7,50"
-        },
-        {
-          "category": "Studio 3",
-          "info": "",
-          "name": "Cordon Bleu vom Hähnchen (160g) mit Thymian-Geflügelsauce, Blumenkohl und Kroketten",
-          "price_ndr": "6,80",
-          "price_external": "8,75"
-        },
-        {
-          "category": "Abspann \"glutenfrei\"",
-          "info": "vegetarisch",
-          "name": "Schokopudding mit Vanillesauce",
-          "price_ndr": "1,26",
-          "price_external": "1,45"
-        },
-        {
-          "category": "1,65",
-          "info": "Abspann \"glutenfrei\"",
-          "name": "vegetarisch Stracciatellacreme .",
-          "price_ndr": "1,45",
-          "price_external": "1,65"
-        }
-      ]
-    },
     "Dienstag": {
       "date": "01.12.2026",
       "items": [
         {
+          "category": "Vorspann \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Lauchcremesuppe | Teller NDR 3,25 € | Gäste 3,80 €",
+          "price_ndr": "1,60",
+          "price_external": "2,22"
+        },
+        {
           "category": "Studio 1",
           "info": "vegan",
-          "name": "Pasta Napoli mit fruchtiger Tomatensauce",
+          "name": "Pasta Napoli mit Knoblauch und fruchtiger Tomatensauce",
           "price_ndr": "3,65",
           "price_external": "5,90"
         },
@@ -62,7 +29,7 @@
         {
           "category": "Studio 3",
           "info": "",
-          "name": "Geschnetzeltes vom Susländer Schwein in Champignonrahm auf Spätzle",
+          "name": "Geschnetzeltes vom Susländer Schwein in Champignonrahm (Knobi) auf Spätzle",
           "price_ndr": "20,22",
           "price_external": "6,80"
         },
@@ -72,6 +39,13 @@
           "name": "Live Sendung Entenkeule mit Orangensauce, Apfelrotkohl und Kartoffelklöße",
           "price_ndr": "9,90",
           "price_external": "12,90"
+        },
+        {
+          "category": "Abspann \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Birne-Vanille-Joghurt",
+          "price_ndr": "1,45",
+          "price_external": "1,65"
         }
       ]
     },
