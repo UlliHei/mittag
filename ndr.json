@@ -6,32 +6,60 @@
       "date": "03.12.2026",
       "items": [
         {
+          "category": "Vorspann \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Tomatensuppe | Teller NDR 3,25 € | Gäste 3,80 €",
+          "price_ndr": "1,60",
+          "price_external": "2,22"
+        },
+        {
           "category": "Studio 1",
           "info": "vegetarisch",
-          "name": "\"Pasta al Pesto\" Grünkohlpesto und gerösteten Nüssen",
+          "name": "\"Pasta al Pesto\" Hausgemachtes Grünkohl-Pesto mit gerösteten Nüssen, dazu geriebener Hartkäse",
           "price_ndr": "3,65",
           "price_external": "5,90"
         },
         {
           "category": "Studio 2",
           "info": "",
-          "name": "Bowl von Pastinake, Wirsing und Blumenkohl mit Kartoffelwürfeln und Schnittlauchdip",
+          "name": "Überbackenes Gemüse mit Kartoffeln und Schnittlauchdip",
           "price_ndr": "5,40",
           "price_external": "7,50"
         },
         {
           "category": "Studio 3",
           "info": "",
-          "name": "Putenragout \"Tandoori\" mit Ananas, Mandelsplittern und Langkornreis",
+          "name": "Tandoori-Putenragout mit Ananas, Mandelsplittern, dazu Reis",
           "price_ndr": "6,80",
           "price_external": "8,75"
         },
         {
-          "category": "Live Sendung",
+          "category": "Live Sendung \"laktosefrei\"",
           "info": "",
-          "name": "Rinderschmorbraten mit Sauce, grünen Bohnen und Kroketten",
+          "name": "Rinderschmorbraten mit Sauce, hausgemachtem Rotkohl und Kroketten oder Klößen",
           "price_ndr": "8,90",
           "price_external": "11,90"
+        },
+        {
+          "category": "Sondersendung",
+          "info": "vegan",
+          "name": "Soja-Stroganoff mit Gewürzgurke, Roter Bete, und Champignons, dazu Reis",
+          "price_ndr": "6,80",
+          "price_external": "8,75"
+        },
+        {
+          "category": "Abspann \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Milchreis mit Pflaumensauce",
+          "price_ndr": "1,45",
+          "price_external": "1,65"
+        },
+        {
+          "category": "Abspann \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Schokopudding mit Vanillesauce",
+          "price_ndr": "1,26",
+          "price_external": "1,45"
         }
       ]
     },
