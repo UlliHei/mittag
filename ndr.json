@@ -6,6 +6,13 @@
       "date": "04.12.2026",
       "items": [
         {
+          "category": "Vorspann",
+          "info": "vegetarisch",
+          "name": "Erbseneintopf |Teller NDR 3,25 € | Gäste 3,80 €",
+          "price_ndr": "1,60",
+          "price_external": "2,22"
+        },
+        {
           "category": "Studio 1",
           "info": "vegetarisch",
           "name": "Gestovte Bohnen in Béchamelsauce mit hausgemachtem Kartoffelpüree",
@@ -15,7 +22,7 @@
         {
           "category": "Studio 2",
           "info": "",
-          "name": "Gemüsepfanne von Möhren, Fenchel und Zucchini mit Koriandersauce und Bulgur",
+          "name": "Gemüsepfanne von Möhren, Fenchel und Zucchini mit Koriandersauce und Couscous",
           "price_ndr": "5,40",
           "price_external": "7,50"
         },
@@ -25,6 +32,20 @@
           "name": "Paniertes Seelachsfilet (160g) mit Remouladensauce und Bratkartoffeln",
           "price_ndr": "6,80",
           "price_external": "8,75"
+        },
+        {
+          "category": "Sondersendung",
+          "info": "",
+          "name": "Rindergulasch mit Salzkartoffelm",
+          "price_ndr": "6,80",
+          "price_external": "8,75"
+        },
+        {
+          "category": "Abspann \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Latte Macchiatopudding",
+          "price_ndr": "1,45",
+          "price_external": "1,65"
         }
       ]
     }
