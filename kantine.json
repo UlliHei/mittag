@@ -1,6 +1,6 @@
 {
   "source": "dpa Kantine",
-  "week": "30.11.2026 - 04.12.2026",
+  "week": "07.12.2026 - 11.12.2026",
   "days": {
     "Montag": {
       "Tagessuppe": {
@@ -12,19 +12,19 @@
         "price": ""
       },
       "Hauptgericht": {
-        "name": "Rindfleischwürfel in Teriyaki-Sojasauce mit Bambus und Bohnen",
+        "name": "Zartes Hähnchenfilet mit Granatapfel in körniger Senfsauce",
         "price": "7,50 €"
       },
       "2. Hauptgericht": {
-        "name": "Reisnudel-Gemüse-Pfanne mit Erdnüssen, Salat und Cesars Dressing",
+        "name": "Spirelli Pasta-Pfanne mit Babyspinat und Kirschtomaten",
         "price": "4,90 €"
       },
       "Vegetarisches Hauptgericht": {
-        "name": "Ragout aus Linsen, Gemüse, Veggie-Hack und Tomate auf Parpadelle-Pasta",
+        "name": "Kartoffel-Kürbis-Taler mit Zucchini, Leinsamen und Kräuterquark",
         "price": "5,50 €"
       },
       "Gemüse": {
-        "name": "glacierte Karotten mit Zwiebeln",
+        "name": "Gedämpfte Bohnen",
         "price": "1,20 €"
       },
       "Beilage": {
@@ -46,19 +46,19 @@
         "price": ""
       },
       "Hauptgericht": {
-        "name": "Truthahn-Involtini mit Spinat gefüllt in Ricotta-Tomaten-Sauce",
+        "name": "Herzhafte Rinderroulade mit Speck und Zwiebeln in Backpflaumensauce mit Zimt",
         "price": "7,50 €"
       },
       "2. Hauptgericht": {
-        "name": "Stampf aus Kartoffeln und Süßkartoffeln mit Kräuterbutter und Zwiebeln",
+        "name": "Blumenkohl-Kartoffel-Stampf mit Kräuterbutter und Schmorzwiebeln",
         "price": "4,90 €"
       },
       "Vegetarisches Hauptgericht": {
-        "name": "Zwei Senfeier auf Kartoffelpüree mit roter Bete",
+        "name": "Spinat-Fetakäse-Kuchen mit Walnüssen und Salat",
         "price": "5,50 €"
       },
       "Gemüse": {
-        "name": "Tagesangebot",
+        "name": "Rotkohl mit Apfel und Zimt",
         "price": "1,20 €"
       },
       "Beilage": {
@@ -80,19 +80,19 @@
         "price": ""
       },
       "Hauptgericht": {
-        "name": "Holsteiner Grünkohl mit Kasselernacken und Kochwurst",
+        "name": "Zanderfilet mit Gemüsestreifen auf Kräuter-Zitronen-Sauce",
         "price": "7,50 €"
       },
       "2. Hauptgericht": {
-        "name": "Bratkartoffeln mit Zwiebeln, Sour cream und Salat",
+        "name": "Kräuter-Grill-Kartoffeln mit Caesar Salad und Guacamole",
         "price": "4,90 €"
       },
       "Vegetarisches Hauptgericht": {
-        "name": "Mit Spinat und Fetakäse gefüllter Wrap mit Frühlingsquark",
+        "name": "Mango Curry mit Linsen und Kichererbsen mit Tomate in Kokosmilch",
         "price": "5,50 €"
       },
       "Gemüse": {
-        "name": "Gegrillter Blumenkohl",
+        "name": "Tagesangebot",
         "price": "1,20 €"
       },
       "Beilage": {
@@ -114,7 +114,7 @@
         "price": ""
       },
       "Hauptgericht": {
-        "name": "dpa-Currywurst mit Alibi-Salat, Röstzwiebeln und Pommes frites",
+        "name": "Gebackenes Schnitzel mit Apfel-Zimt-Spalten und Orangen-Hollandaise",
         "price": "7,50 €"
       },
       "2. Hauptgericht": {
@@ -122,7 +122,7 @@
         "price": ""
       },
       "Vegetarisches Hauptgericht": {
-        "name": "Rote-Bete-Knödel auf cremigen Waldpilzen mit Kräutern",
+        "name": "Aubergine mit einer Couscous-Tomaten-Füllung und Joghurt-Dip",
         "price": "5,50 €"
       },
       "Gemüse": {
@@ -148,8 +148,8 @@
         "price": ""
       },
       "Hauptgericht": {
-        "name": "Lauch-Hackfleisch-Suppe mit Kartoffeln in Käsecreme mit Baguette",
-        "price": "7,50 €"
+        "name": "Rotbarsch im Kräutermantel mit Remoulade, Kartoffelgratin und Salat",
+        "price": "8,50 €"
       },
       "2. Hauptgericht": {
         "name": "Tagesangebot",
