@@ -1,36 +1,36 @@
 {
-  "week": "KARTE VOM 30. — 04. Dezember 2026",
+  "week": "KARTE VOM 07. — 11. Dezember 2026",
   "specials": "Täglich wechselnd: Suppe…10,90 Euro / Salat…10,90 Euro / Aufläufe...ab 10,90 Euro",
   "items": [
     {
       "category": "Montag",
-      "name": "Schmorkohl mit Rinderhack, Dillschmand, Salzkartoffeln",
-      "description": "Schmorkohl mit Rinderhack, Dillschmand, Salzkartoffeln",
-      "price": "14,90"
+      "name": "Nürnberger Rostbratwürstchen, Sauerkraut, Salzkartoffeln, süßer Senf",
+      "description": "Nürnberger Rostbratwürstchen, Sauerkraut, Salzkartoffeln, süßer Senf",
+      "price": "15,90"
     },
     {
       "category": "Dienstag",
-      "name": "Hühnerbein im Speckmantel, Pflaumensauce, Butterreis, Porreegemüse",
-      "description": "Hühnerbein im Speckmantel, Pflaumensauce, Butterreis, Porreegemüse",
+      "name": "Hähnchen süß-sauer mit Ananas, Cashewnüssen, Duftreis",
+      "description": "Hähnchen süß-sauer mit Ananas, Cashewnüssen, Duftreis",
       "price": "15,90"
     },
     {
       "category": "Mittwoch",
-      "name": "Hausgemachte Rinderroulade, Rotkohl, feines Sößchen, Kartoffelkloß",
-      "description": "Hausgemachte Rinderroulade, Rotkohl, feines Sößchen, Kartoffelkloß",
-      "price": "16,90"
+      "name": "Rinderhackbällchen in Pilzrahmsauce, Kartoffelpüree, Preiselbeeren",
+      "description": "Rinderhackbällchen in Pilzrahmsauce, Kartoffelpüree, Preiselbeeren",
+      "price": "15,90"
     },
     {
       "category": "Donnerstag",
-      "name": "Rote Betetaler mit Feta gebacken, Sesam-Joghurtsauce, Couscous, Chicoree",
-      "description": "Rote Betetaler mit Feta gebacken, Sesam-Joghurtsauce, Couscous, Chicoree",
-      "price": "15,90"
+      "name": "Grünkohl vegetarisch mit gebackener Pfefferbirne & glasierten Kartöffelchen",
+      "description": "Grünkohl vegetarisch mit gebackener Pfefferbirne & glasierten Kartöffelchen",
+      "price": "14,90"
     },
     {
       "category": "Freitag",
-      "name": "Cheeseburger mit Rinderbulette, Krautsalat, Ofenpommes",
-      "description": "Cheeseburger mit Rinderbulette, Krautsalat, Ofenpommes",
-      "price": "15,90"
+      "name": "Spaghetti mit Sauce Bolognese & frisch geriebenem Parmesan",
+      "description": "Spaghetti mit Sauce Bolognese & frisch geriebenem Parmesan",
+      "price": "14,90"
     }
   ],
   "url": "https://harbecks-henkelmann.de/speiseplan/"
