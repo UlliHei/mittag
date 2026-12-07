@@ -1,19 +1,19 @@
 {
   "items": [
     {
-      "name": "Gemüsegratin",
-      "description": "Brokkoli I Karotten I Paprika I mit Käse überbacken I Beilagensalat",
+      "name": "Quiche Lorraine",
+      "description": "Süßkartoffeln I Coleslaw",
       "price": "8,90"
     },
     {
-      "name": "Hähnchenbrust in Champignonrahmsoße",
-      "description": "Hähnchenbrust I Champiognonrahmsoße I Butter I Spätzle I Beilagensalat",
-      "price": "10,90"
+      "name": "Cremige Chicken-Curry One Pot Pasta",
+      "description": "Penne I Curry-Sahnesoße I Hähnchenbruststreifen I geschmolzener Mozzarella",
+      "price": "11,90"
     },
     {
-      "name": "Cordon Bleu mit Kartoffelspalten",
-      "description": "Cordon Bleu I mit Käse und Schinken gefüllt I Kartoffelspalten I Kräuterquark",
-      "price": "11,90"
+      "name": "Chilli con Carne",
+      "description": "Rinderhackfleisch I Bohnen I Basmatireis",
+      "price": "9,90"
     }
   ]
 }
