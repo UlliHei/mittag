@@ -1,5 +1,171 @@
 {
   "source": "NDR Kasino Hamburg-Rothenbaum",
   "url": "https://www.ndr.de/speiseplan",
-  "days": {}
+  "days": {
+    "Montag": {
+      "date": "07.12.2026",
+      "items": [
+        {
+          "category": "Vorspann \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Kürbiscremesuppe | Teller NDR 3,25 € | Gäste 3,80 €",
+          "price_ndr": "1,60",
+          "price_external": "2,22"
+        },
+        {
+          "category": "Studio 1",
+          "info": "vegetarisch",
+          "name": "\"Pasta al porro\" mit feiner Lauchsauce und geriebenem Hartkäse",
+          "price_ndr": "3,65",
+          "price_external": "5,90"
+        },
+        {
+          "category": "Studio 2",
+          "info": "",
+          "name": "Fruchtiges Kürbis-Pastinakengemüse in Kokos-Currysauce (Knobi) mit Reis",
+          "price_ndr": "5,40",
+          "price_external": "7,50"
+        },
+        {
+          "category": "Studio 3",
+          "info": "",
+          "name": "Tandoori-Putenragout mit Ananas, Mandelsplittern, dazu Reis",
+          "price_ndr": "6,80",
+          "price_external": "8,75"
+        },
+        {
+          "category": "Sondersendung",
+          "info": "vegan",
+          "name": "Soja-Stroganoff mit Gewürzgurke, Roter Bete, und Champignons, dazu Reis",
+          "price_ndr": "5,40",
+          "price_external": "7,50"
+        },
+        {
+          "category": "Abspann",
+          "info": "",
+          "name": "Hausgemachtes Lebkuchen-Mousse (mit Gelatine)",
+          "price_ndr": "1,45",
+          "price_external": "1,65"
+        }
+      ]
+    },
+    "Dienstag": {
+      "date": "08.12.2026",
+      "items": [
+        {
+          "category": "Studio 1",
+          "info": "vegan",
+          "name": "Kleine Kartoffeln mit Kräutersojadip und buntem Salat mit Dressing nach Wahl",
+          "price_ndr": "3,65",
+          "price_external": "5,90"
+        },
+        {
+          "category": "Studio 2",
+          "info": "",
+          "name": "Gemüsestroganoff von Kohlrabi, Zucchini mit Roter Bete, Champignons an Spätzle",
+          "price_ndr": "5,40",
+          "price_external": "7,50"
+        },
+        {
+          "category": "Studio 3",
+          "info": "",
+          "name": "Kohlroulade (250g) mit Specksauce und Salzkartoffeln",
+          "price_ndr": "6,80",
+          "price_external": "8,75"
+        },
+        {
+          "category": "Live Sendung",
+          "info": "",
+          "name": "Auf der Haut gebratenes Lachsfilet mit Kürbis-Risotto",
+          "price_ndr": "9,50",
+          "price_external": "11,50"
+        }
+      ]
+    },
+    "Mittwoch": {
+      "date": "09.12.2026",
+      "items": [
+        {
+          "category": "Studio 1",
+          "info": "vegan",
+          "name": "Pasta Pepperonata mit Paprikasauce",
+          "price_ndr": "3,65",
+          "price_external": "5,90"
+        },
+        {
+          "category": "Studio 2",
+          "info": "",
+          "name": "Sellerieschnitzel mit geschmolzenen Äpfeln und Zwiebeln und Kartoffelpüree",
+          "price_ndr": "1,26",
+          "price_external": "5,40"
+        },
+        {
+          "category": "7,50",
+          "info": "",
+          "name": "Studio 3 Grünkohl nach Art des Hauses mit einer Kohlwurst, Kassler und Röstkartoffeln",
+          "price_ndr": "6,80",
+          "price_external": "8,75"
+        }
+      ]
+    },
+    "Donnerstag": {
+      "date": "10.12.2026",
+      "items": [
+        {
+          "category": "Studio 1",
+          "info": "",
+          "name": "Steckrübeneintopf mit Karotten, Kartoffeln und Petersilie",
+          "price_ndr": "3,65",
+          "price_external": "5,90"
+        },
+        {
+          "category": "Studio 2",
+          "info": "",
+          "name": "Gemüsepfanne von gelben Rüben, Weißkohl und Brokkoli mit feuriger Chilisauce und Bulgur",
+          "price_ndr": "5,40",
+          "price_external": "7,50"
+        },
+        {
+          "category": "Studio 3",
+          "info": "",
+          "name": "Thüringer Bratwurst(100g) mit Sauerkraut und Kartoffelpüree",
+          "price_ndr": "6,80",
+          "price_external": "8,75"
+        },
+        {
+          "category": "Live Sendung",
+          "info": "vegetarisch",
+          "name": "Linguine mit Trüffelsauce und italienischem Hartkäse",
+          "price_ndr": "9,99",
+          "price_external": "9,99"
+        }
+      ]
+    },
+    "Freitag": {
+      "date": "11.12.2026",
+      "items": [
+        {
+          "category": "Studio 1",
+          "info": "vegetarisch",
+          "name": "Rahmspinat mit zwei Spiegeleiern und Salzkartoffeln",
+          "price_ndr": "3,65",
+          "price_external": "5,90"
+        },
+        {
+          "category": "Studio 2",
+          "info": "",
+          "name": "\"Gelbe Asia Noodle Soup\" mit Pilzen, Weißkohl, Pak Choi und Mie Nudeln",
+          "price_ndr": "5,40",
+          "price_external": "7,50"
+        },
+        {
+          "category": "Studio 3",
+          "info": "",
+          "name": "Gebratenes Seehechtfilet mit Meerrettichkruste, Limonensauce und Gemüsereis",
+          "price_ndr": "6,80",
+          "price_external": "8,75"
+        }
+      ]
+    }
+  }
 }
