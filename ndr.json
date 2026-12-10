@@ -2,67 +2,13 @@
   "source": "NDR Kasino Hamburg-Rothenbaum",
   "url": "https://www.ndr.de/speiseplan",
   "days": {
-    "Mittwoch": {
-      "date": "09.12.2026",
-      "items": [
-        {
-          "category": "Vorspann \"gluten- und laktosefrei\"",
-          "info": "vegan",
-          "name": "Pürierte Kartoffelsuppe | Teller NDR 3,25 € | Gäste 3,80 €",
-          "price_ndr": "1,60",
-          "price_external": "2,22"
-        },
-        {
-          "category": "Studio 1 \"laktosefrei\"",
-          "info": "vegan",
-          "name": "Pasta Pepperonata mit Paprikasauce(Knobi)",
-          "price_ndr": "3,65",
-          "price_external": "5,90"
-        },
-        {
-          "category": "Studio 2 \"laktosefrei\"",
-          "info": "",
-          "name": "Sellerieschnitzel mit geschmolzenen Äpfeln und Zwiebeln und Kartoffelpüree",
-          "price_ndr": "5,40",
-          "price_external": "7,50"
-        },
-        {
-          "category": "Studio 3 \"laktosefrei\"",
-          "info": "",
-          "name": "Grünkohl nach Art des Hauses mit einer Kohlwurst(50g), Kassler(50g) und Röstkartoffeln",
-          "price_ndr": "6,80",
-          "price_external": "8,75"
-        },
-        {
-          "category": "Live Sendung \"laktosefrei\"",
-          "info": "",
-          "name": "Leberkäs-Burger 1,9,20a/b,22,29,31 Leberkäse(125g), Burgersauce, Kraut, Röstzwiebeln, Spiegelei und süßer Senf, dazu Fritten",
-          "price_ndr": "9,10",
-          "price_external": "11,65"
-        },
-        {
-          "category": "Sondersendung \"gluten- und laktosefrei\"",
-          "info": "vegan",
-          "name": "Grünkohl mit Röstkartoffeln",
-          "price_ndr": "5,40",
-          "price_external": "7,50"
-        },
-        {
-          "category": "Abspann \"glutenfrei\"",
-          "info": "vegetarisch",
-          "name": "Vanillepudding mit Schokosauce",
-          "price_ndr": "1,45",
-          "price_external": "1,65"
-        }
-      ]
-    },
     "Donnerstag": {
       "date": "10.12.2026",
       "items": [
         {
-          "category": "Studio 1",
-          "info": "",
-          "name": "Steckrübeneintopf mit Karotten, Kartoffeln und Petersilie",
+          "category": "Studio 1 \"glutenfrei\"",
+          "info": "vegan",
+          "name": "Steckrübeneintopf mit Karotten, Kartoffeln und Petersilie | Tasse NDR 1,60 € | Gäste 2,22 €",
           "price_ndr": "3,65",
           "price_external": "5,90"
         },
@@ -76,16 +22,37 @@
         {
           "category": "Studio 3",
           "info": "",
-          "name": "Thüringer Bratwurst(100g) mit Sauerkraut und Kartoffelpüree",
+          "name": "Thüringer Bratwurst (100g) mit gelben Rüben, Weißkohl und Brokkoli, Sauce und Kartoffelpüree",
+          "price_ndr": "6,80",
+          "price_external": "8,75"
+        },
+        {
+          "category": "Studio 3",
+          "info": "",
+          "name": "Geflügel-Bratwurst (100g) mit gelben Rüben, Weißkohl und Brokkoli, Sauce und Kartoffelpüree und Kartoffelpüree",
           "price_ndr": "6,80",
           "price_external": "8,75"
         },
         {
           "category": "Live Sendung",
           "info": "vegetarisch",
-          "name": "Linguine mit Trüffelsauce und italienischem Hartkäse",
-          "price_ndr": "9,99",
-          "price_external": "9,99"
+          "name": "Linguine al Tartufo mit Trüffelsauce und geriebenem Hartkäse",
+          "price_ndr": "7,50",
+          "price_external": "9,50"
+        },
+        {
+          "category": "Zum Eintopf: \"gluten- und laktosefrei\"",
+          "info": "",
+          "name": "Wiener Wurst (50g)",
+          "price_ndr": "1,25",
+          "price_external": "1,60"
+        },
+        {
+          "category": "Abspann \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Vanillepudding mit Schokosauce",
+          "price_ndr": "1,45",
+          "price_external": "1,65"
         }
       ]
     },
