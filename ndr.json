@@ -2,60 +2,6 @@
   "source": "NDR Kasino Hamburg-Rothenbaum",
   "url": "https://www.ndr.de/speiseplan",
   "days": {
-    "Donnerstag": {
-      "date": "10.12.2026",
-      "items": [
-        {
-          "category": "Studio 1 \"glutenfrei\"",
-          "info": "vegan",
-          "name": "Steckrübeneintopf mit Karotten, Kartoffeln und Petersilie | Tasse NDR 1,60 € | Gäste 2,22 €",
-          "price_ndr": "3,65",
-          "price_external": "5,90"
-        },
-        {
-          "category": "Studio 2",
-          "info": "",
-          "name": "Gemüsepfanne von gelben Rüben, Weißkohl und Brokkoli mit feuriger Chilisauce und Bulgur",
-          "price_ndr": "5,40",
-          "price_external": "7,50"
-        },
-        {
-          "category": "Studio 3",
-          "info": "",
-          "name": "Thüringer Bratwurst (100g) mit gelben Rüben, Weißkohl und Brokkoli, Sauce und Kartoffelpüree",
-          "price_ndr": "6,80",
-          "price_external": "8,75"
-        },
-        {
-          "category": "Studio 3",
-          "info": "",
-          "name": "Geflügel-Bratwurst (100g) mit gelben Rüben, Weißkohl und Brokkoli, Sauce und Kartoffelpüree und Kartoffelpüree",
-          "price_ndr": "6,80",
-          "price_external": "8,75"
-        },
-        {
-          "category": "Live Sendung",
-          "info": "vegetarisch",
-          "name": "Linguine al Tartufo mit Trüffelsauce und geriebenem Hartkäse",
-          "price_ndr": "7,50",
-          "price_external": "9,50"
-        },
-        {
-          "category": "Zum Eintopf: \"gluten- und laktosefrei\"",
-          "info": "",
-          "name": "Wiener Wurst (50g)",
-          "price_ndr": "1,25",
-          "price_external": "1,60"
-        },
-        {
-          "category": "Abspann \"glutenfrei\"",
-          "info": "vegetarisch",
-          "name": "Vanillepudding mit Schokosauce",
-          "price_ndr": "1,45",
-          "price_external": "1,65"
-        }
-      ]
-    },
     "Freitag": {
       "date": "11.12.2026",
       "items": [
