@@ -6,25 +6,53 @@
       "date": "11.12.2026",
       "items": [
         {
-          "category": "Studio 1",
+          "category": "Vorspann \"glutenfrei\"",
+          "info": "vegan",
+          "name": "Steckrübeneintopf | Teller NDR 3,25€ | Gäste 3,80€",
+          "price_ndr": "1,60",
+          "price_external": "2,22"
+        },
+        {
+          "category": "Studio 1 \"glutenfrei\"",
           "info": "vegetarisch",
           "name": "Rahmspinat mit zwei Spiegeleiern und Salzkartoffeln",
           "price_ndr": "3,65",
           "price_external": "5,90"
         },
         {
-          "category": "Studio 2",
+          "category": "Studio 2 \"glutenfrei\"",
           "info": "",
-          "name": "\"Gelbe Asia Noodle Soup\" mit Pilzen, Weißkohl, Pak Choi und Mie Nudeln",
+          "name": "\"Gelbe Asia Noodle Soup\" mit Pilzen, Weißkohl, Pak Choi, Knoblauch und Reisnudeln",
           "price_ndr": "5,40",
           "price_external": "7,50"
         },
         {
           "category": "Studio 3",
           "info": "",
-          "name": "Gebratenes Seehechtfilet mit Meerrettichkruste, Limonensauce und Gemüsereis",
+          "name": "Gebratenes Lachsforellenfilet mit Meerrettichsauce, buntem Gemüse und Reis",
           "price_ndr": "6,80",
           "price_external": "8,75"
+        },
+        {
+          "category": "Studio 3",
+          "info": "",
+          "name": "Gebratenes Lachsforellenfilet mit Meerrettichsauce, buntem Gemüse und Kürbis-Risotto",
+          "price_ndr": "6,80",
+          "price_external": "8,75"
+        },
+        {
+          "category": "Abspann \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Vanillejoghurt .",
+          "price_ndr": "1,45",
+          "price_external": "1,65"
+        },
+        {
+          "category": "Abspann \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Latte Macchiatopudding",
+          "price_ndr": "1,45",
+          "price_external": "1,65"
         }
       ]
     }
