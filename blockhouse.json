@@ -2,51 +2,51 @@
   "items": [
     {
       "category": "Montag",
-      "date": "07.12.2026",
-      "name": "Würzige Beef Ribs",
-      "description": "mit knusprigen Pommes frites und Coleslaw Garnitur",
+      "date": "14.12.2026",
+      "name": "Königsberger Klopse",
+      "description": "in Kapernsauce, mit Basmatireis und Roter Bete",
       "price": "14,00 €"
     },
     {
       "category": "Dienstag",
-      "date": "08.12.2026",
-      "name": "Zarte Hähnchenstreifen",
-      "description": "in Curry-Ingwersoubise klassisch mit Zwiebeln angemacht, dazu Erbsenreis",
+      "date": "15.12.2026",
+      "name": "Wildschweingulasch",
+      "description": "zart gegart in einer aromatischen Sauce mit feinen Waldpilzen, dazu Apfelrotkohl und Spätzle",
       "price": "14,00 €"
     },
     {
       "category": "Mittwoch",
-      "date": "09.12.2026",
+      "date": "16.12.2026",
       "name": "Saftig gegrilltes Huftsteak",
-      "description": "mit Broccoli-Bohnen-Erbsengemüse und Baked Potato mit Sour Cream",
+      "description": "mit Chilibohnen-Gemüse und Baked Potato mit Sour Cream",
       "price": "15,00 €"
     },
     {
       "category": "Donnerstag",
-      "date": "10.12.2026",
-      "name": "Lammgulasch",
-      "description": "in kräftiger Rosmarin-Thymian-Sauce, dazu Kartoffelgratin",
+      "date": "17.12.2026",
+      "name": "Szegediner Gulasch",
+      "description": "zart geschmorte Rindfleischwürfel in Sauerkraut, dazu Kartoffelpüree",
       "price": "14,00 €"
     },
     {
       "category": "Freitag",
-      "date": "11.12.2026",
-      "name": "Goldbarschfilet",
-      "description": "in Beurre blanc, dazu Kartoffelpüree",
+      "date": "18.12.2026",
+      "name": "Backfisch",
+      "description": "dazu Kartoffelsalat und Remouladen-Dip",
       "price": "14,00 €"
     },
     {
       "category": "Wochen-Highlight",
-      "date": "07.12. bis 11.12.2026",
-      "name": "Putenmedaillons",
-      "description": "zart gegrillt, mit frischem Saisongemüse und Pommes frites",
+      "date": "14.12. bis 18.12.2026",
+      "name": "Block Burger",
+      "description": "dazu Baked Potato mit Sour Cream und BLOCK HOUSE Brot",
       "price": "15,00 €"
     },
     {
       "category": "Wochen-Highlight",
-      "date": "07.12. bis 11.12.2026",
-      "name": "Großer Salat",
-      "description": "mit frisch gebratenen Rindfleischstreifen, American Dressing und BLOCK HOUSE Brot, vorweg eine Bruschetta",
+      "date": "14.12. bis 18.12.2026",
+      "name": "Rindfleischstreifen",
+      "description": "kross gebraten, mit feinen Pilzen in Rahm und Pommes frites",
       "price": "15,00 €"
     }
   ]
