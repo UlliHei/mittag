@@ -1,35 +1,35 @@
 {
-  "week": "KARTE VOM 07. — 11. Dezember 2026",
+  "week": "KARTE VOM 14. — 18. Dezember 2026",
   "specials": "Täglich wechselnd: Suppe…10,90 Euro / Salat…10,90 Euro / Aufläufe...ab 10,90 Euro",
   "items": [
     {
       "category": "Montag",
-      "name": "Nürnberger Rostbratwürstchen, Sauerkraut, Salzkartoffeln, süßer Senf",
-      "description": "Nürnberger Rostbratwürstchen, Sauerkraut, Salzkartoffeln, süßer Senf",
+      "name": "Roastbeef, hausgemachte Remoulade, Röstkartoffeln",
+      "description": "Roastbeef, hausgemachte Remoulade, Röstkartoffeln",
       "price": "15,90"
     },
     {
       "category": "Dienstag",
-      "name": "Hähnchen süß-sauer mit Ananas, Cashewnüssen, Duftreis",
-      "description": "Hähnchen süß-sauer mit Ananas, Cashewnüssen, Duftreis",
-      "price": "15,90"
+      "name": "Zürcher Geschnetzeltes vom Kalb, Kartoffelrösti, Gurkensalat",
+      "description": "Zürcher Geschnetzeltes vom Kalb, Kartoffelrösti, Gurkensalat",
+      "price": "16,90"
     },
     {
       "category": "Mittwoch",
-      "name": "Rinderhackbällchen in Pilzrahmsauce, Kartoffelpüree, Preiselbeeren",
-      "description": "Rinderhackbällchen in Pilzrahmsauce, Kartoffelpüree, Preiselbeeren",
+      "name": "Cordon bleu, Zitronenbutter, Spinat, Kartoffelgratin",
+      "description": "Cordon bleu, Zitronenbutter, Spinat, Kartoffelgratin",
       "price": "15,90"
     },
     {
       "category": "Donnerstag",
-      "name": "Grünkohl vegetarisch mit gebackener Pfefferbirne & glasierten Kartöffelchen",
-      "description": "Grünkohl vegetarisch mit gebackener Pfefferbirne & glasierten Kartöffelchen",
-      "price": "14,90"
+      "name": "Veget. Nussbraten, feines Sößchen, Rotkohl, glasierte Kartoffeln",
+      "description": "Veget. Nussbraten, feines Sößchen, Rotkohl, glasierte Kartoffeln",
+      "price": "15,90"
     },
     {
       "category": "Freitag",
-      "name": "Spaghetti mit Sauce Bolognese & frisch geriebenem Parmesan",
-      "description": "Spaghetti mit Sauce Bolognese & frisch geriebenem Parmesan",
+      "name": "Japanisch gekochter Rettich, Hühnchenhack, Duftreis, Sesam",
+      "description": "Japanisch gekochter Rettich, Hühnchenhack, Duftreis, Sesam",
       "price": "14,90"
     }
   ],
