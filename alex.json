@@ -1,19 +1,19 @@
 {
   "items": [
     {
-      "name": "Quiche Lorraine",
-      "description": "Süßkartoffeln I Coleslaw",
+      "name": "Bunter Salat mit Thunfisch",
+      "description": "Thunfisch I Paprika I Ei I Zwiebel I Kräuterbaguette",
       "price": "8,90"
     },
     {
-      "name": "Cremige Chicken-Curry One Pot Pasta",
-      "description": "Penne I Curry-Sahnesoße I Hähnchenbruststreifen I geschmolzener Mozzarella",
-      "price": "11,90"
+      "name": "Cremige Hähnchen-Pasta",
+      "description": "Hähnchen I Brokkoli I Pasta I Sahnesoße I frische Tomaten I Parmesan",
+      "price": "9,90"
     },
     {
-      "name": "Chilli con Carne",
-      "description": "Rinderhackfleisch I Bohnen I Basmatireis",
-      "price": "9,90"
+      "name": "Putengyros-Reispfanne",
+      "description": "Putenfleisch I Reis I hausgemachtes Tzatziki",
+      "price": "10,90"
     }
   ]
 }
