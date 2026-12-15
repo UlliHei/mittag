@@ -6,16 +6,23 @@
       "date": "15.12.2026",
       "items": [
         {
-          "category": "Studio 1",
+          "category": "Vorspann",
           "info": "vegetarisch",
-          "name": "Backed Potatoe mit Spinat, Tomaten und Käse überbacken",
+          "name": "Lauchcremesuppe | Teller NDR 3,25 € | Gäste 3,80 €",
+          "price_ndr": "1,60",
+          "price_external": "2,22"
+        },
+        {
+          "category": "Studio 1 \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Backed Potatoe mit Spinat(Knobi), Tomaten und Käse überbacken, dazu Kräuterquark",
           "price_ndr": "3,65",
           "price_external": "5,90"
         },
         {
-          "category": "Studio 2",
+          "category": "Studio 2 \"gluten- und laktosefrei\"",
           "info": "",
-          "name": "Grünes Gemüsecurry von Rosenkohl, Pastinake und Spinat dazu Vollkornreis",
+          "name": "Gemüsecurry von Rosenkohl, Pastinake, Blumenkohl und Porree(Knobi) auf Reis",
           "price_ndr": "5,40",
           "price_external": "7,50"
         },
@@ -29,9 +36,16 @@
         {
           "category": "Live Sendung",
           "info": "vegetarisch",
-          "name": "Geschmorter Sellerie mit Sojasauce und Honig glaciert auf Kartoffelpüree und buntem Gemüse",
-          "price_ndr": "9,99",
-          "price_external": "9,99"
+          "name": "Geschmorter Sellerie mit Sojasauce und Honig glaciert auf Kartoffelpüree, Selleriesauce und buntem Gemüse",
+          "price_ndr": "5,40",
+          "price_external": "7,50"
+        },
+        {
+          "category": "Abspann \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Pfirsich-Vanille-Joghurt",
+          "price_ndr": "1,45",
+          "price_external": "1,65"
         }
       ]
     },
