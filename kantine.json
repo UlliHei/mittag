@@ -1,6 +1,6 @@
 {
   "source": "dpa Kantine",
-  "week": "07.12.2026 - 11.12.2026",
+  "week": "14.12.2026 - 18.12.2026",
   "days": {
     "Montag": {
       "Tagessuppe": {
@@ -12,23 +12,23 @@
         "price": ""
       },
       "Hauptgericht": {
-        "name": "Zartes Hähnchenfilet mit Granatapfel in körniger Senfsauce",
+        "name": "Feiner Kräuterbraten vom Schwein in Bratenjus mit frischer Petersilie",
         "price": "7,50 €"
       },
       "2. Hauptgericht": {
-        "name": "Spirelli Pasta-Pfanne mit Babyspinat und Kirschtomaten",
-        "price": "4,90 €"
+        "name": "Tagesangebot",
+        "price": ""
       },
       "Vegetarisches Hauptgericht": {
-        "name": "Kartoffel-Kürbis-Taler mit Zucchini, Leinsamen und Kräuterquark",
+        "name": "Spätzlepfanne mit Pilzen, Bohnen und pflanzlichem Kräuterrahm",
         "price": "5,50 €"
       },
       "Gemüse": {
-        "name": "Gedämpfte Bohnen",
+        "name": "Rosenkohl",
         "price": "1,20 €"
       },
       "Beilage": {
-        "name": "Tagesangebot",
+        "name": "Makkaroni-Nudeln",
         "price": "1,20 €"
       },
       "Dessert": {
@@ -46,23 +46,23 @@
         "price": ""
       },
       "Hauptgericht": {
-        "name": "Herzhafte Rinder-roulade mit Speck und Zwiebeln in Backpflaumensauce mit Zimt",
+        "name": "Hähnchen-Oberkeulenfile auf der Haut gegrillt mit Bacon-Bechamel überbacken",
         "price": "7,50 €"
       },
       "2. Hauptgericht": {
-        "name": "Blumenkohl-Kartoffel-Stampf mit Kräuterbutter und Schmorzwiebeln",
-        "price": "4,90 €"
+        "name": "Tagesangebot",
+        "price": ""
       },
       "Vegetarisches Hauptgericht": {
-        "name": "Spinat-Fetakäse-Kuchen mit Walnüssen und Salat",
+        "name": "Tortellini \"Ricotta & Spinaci\" mit Spinat-Cremesauce und Parmesan",
         "price": "5,50 €"
       },
       "Gemüse": {
-        "name": "Rotkohl mit Apfel und Zimt",
+        "name": "Buttererbsen",
         "price": "1,20 €"
       },
       "Beilage": {
-        "name": "Tagesangebot",
+        "name": "Kroketten",
         "price": "1,20 €"
       },
       "Dessert": {
@@ -80,23 +80,23 @@
         "price": ""
       },
       "Hauptgericht": {
-        "name": "Zanderfilet mit Gemüsestreifen auf Kräuter-Zitronen-Sauce",
+        "name": "Rinderhacksteak auf heller Rosenkohl-Bratensauce",
         "price": "7,50 €"
       },
       "2. Hauptgericht": {
-        "name": "Kräuter-Grill-Kartoffeln mit Caesar Salad und Guacamole",
-        "price": "4,90 €"
+        "name": "Tagesangebot",
+        "price": ""
       },
       "Vegetarisches Hauptgericht": {
-        "name": "Mango Curry mit Linsen und Kichererbsen mit Tomate in Kokosmilch",
+        "name": "Vegane Köttbular mit Spitzkohl, Paprika und Dill-Dip",
         "price": "5,50 €"
       },
       "Gemüse": {
-        "name": "Tagesangebot",
+        "name": "Prinzessbohnen",
         "price": "1,20 €"
       },
       "Beilage": {
-        "name": "Tagesangebot",
+        "name": "Kartoffelpüree",
         "price": "1,20 €"
       },
       "Dessert": {
@@ -114,7 +114,7 @@
         "price": ""
       },
       "Hauptgericht": {
-        "name": "Gebackenes Schnitzel mit Apfel-Zimt-Spalten und Orangen-Hollandaise",
+        "name": "Letzte Currywurst 2026 mit fruchtiger Currysauce, Röstzwiebeln, Alibi-Salat und Pommes frites",
         "price": "7,50 €"
       },
       "2. Hauptgericht": {
@@ -122,15 +122,15 @@
         "price": ""
       },
       "Vegetarisches Hauptgericht": {
-        "name": "Aubergine mit einer Couscous-Tomaten-Füllung und Joghurt-Dip",
+        "name": "Pasta Rigatoni mit Kirschtomaten, Parmesan und hausgemachtem Rauke-Pesto",
         "price": "5,50 €"
       },
       "Gemüse": {
-        "name": "Mediterranes Ofengemüse",
+        "name": "Grillchampignons",
         "price": "1,20 €"
       },
       "Beilage": {
-        "name": "Tagesangebot",
+        "name": "Pommes julienne",
         "price": "1,20 €"
       },
       "Dessert": {
@@ -140,27 +140,27 @@
     },
     "Freitag": {
       "Tagessuppe": {
-        "name": "Tagesangebot",
+        "name": "Geschlossen",
         "price": ""
       },
       "Salate": {
-        "name": "Tagesangebot",
+        "name": "Geschlossen",
         "price": ""
       },
       "Hauptgericht": {
-        "name": "Rotbarsch im Kräutermantel mit Remoulade, Kartoffelgratin und Salat",
-        "price": "8,50 €"
+        "name": "Geschlossen",
+        "price": ""
       },
       "2. Hauptgericht": {
-        "name": "Tagesangebot",
+        "name": "Geschlossen",
         "price": ""
       },
       "Vegetarisches Hauptgericht": {
-        "name": "Tagesangebot",
+        "name": "Geschlossen",
         "price": ""
       },
       "Gemüse": {
-        "name": "Mediterranes Ofengemüse",
+        "name": "",
         "price": "1,20 €"
       },
       "Beilage": {
