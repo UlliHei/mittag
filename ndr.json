@@ -6,16 +6,23 @@
       "date": "16.12.2026",
       "items": [
         {
-          "category": "Studio 1",
+          "category": "Vorspann",
           "info": "vegetarisch",
+          "name": "Apfel-Selleriecremesuppe | Teller NDR 3,25 € | Gäste 3,80 €",
+          "price_ndr": "1,60",
+          "price_external": "2,22"
+        },
+        {
+          "category": "Studio 1 \"laktosefrei\"",
+          "info": "vegan",
           "name": "Pasta mit Brokkolisauce",
           "price_ndr": "3,65",
           "price_external": "5,90"
         },
         {
-          "category": "Studio 2",
+          "category": "Studio 2 \"glutenfrei\"",
           "info": "",
-          "name": "Steckrüben-Möhrengemüse mit Walnusssauce und Kartoffelpüree",
+          "name": "Steckrüben-Möhrengemüse mit Walnusssauce und hausgemachtem Kartoffelpüree",
           "price_ndr": "1,26",
           "price_external": "5,40"
         },
@@ -25,6 +32,27 @@
           "name": "Studio 3 Hühnerfrikassee mit feinen Champignons, Erbsen und Spargel, dazu Reis",
           "price_ndr": "6,80",
           "price_external": "8,75"
+        },
+        {
+          "category": "Live Sendung",
+          "info": "vegan",
+          "name": "Aus dem Wok: gebratenes Gemüse von Brokkoli, Karotten, Champignons, Lauch und Sprossen (Knobi) mit Basmatireis und fruchtig-scharfer Sauce",
+          "price_ndr": "6,90",
+          "price_external": "8,90"
+        },
+        {
+          "category": "Abspann",
+          "info": "vegetarisch",
+          "name": "Grießpudding mit Pflaumensauce",
+          "price_ndr": "1,45",
+          "price_external": "1,65"
+        },
+        {
+          "category": "Abspann \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Hausgemachtes Schokomousse .",
+          "price_ndr": "1,45",
+          "price_external": "1,65"
         }
       ]
     },
