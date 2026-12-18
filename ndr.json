@@ -2,36 +2,50 @@
   "source": "NDR Kasino Hamburg-Rothenbaum",
   "url": "https://www.ndr.de/speiseplan",
   "days": {
-    "Donnerstag": {
-      "date": "17.12.2026",
+    "Freitag": {
+      "date": "18.12.2026",
       "items": [
+        {
+          "category": "Vorspann",
+          "info": "vegetarisch",
+          "name": "Spinatcremesuppe (Knobi) | Teller NDR 3,25 € | Gäste 3,80 €",
+          "price_ndr": "1,60",
+          "price_external": "2,22"
+        },
+        {
+          "category": "Studio 1 \"laktose- und glutenfrei\"",
+          "info": "vegan",
+          "name": "\"Dhal Bat\" tibetisches Linsengericht mit viel Gemüse(Knobi) und Reis",
+          "price_ndr": "3,65",
+          "price_external": "5,90"
+        },
         {
           "category": "Studio 2",
           "info": "",
-          "name": "Frisches Gemüse von Rosenkohl, Karotten, Pastinaken und Kürbis mit Béchamelsauce und hausgemachten Kartoffelpüree",
+          "name": "Gebackener Hirtenkäse mit Ofengemüse von Zucchini, Aubergine und Paprika dazu Joghurt-Gurkendip und Nanbrot",
           "price_ndr": "5,40",
           "price_external": "7,50"
         },
         {
           "category": "Studio 3",
           "info": "",
-          "name": "Geschnetzeltes vom Susländer Schwein mit Zucchini, Tomaten und Reisnudeln (Knobi)",
+          "name": "Seelachsfilet \"Piccata Milanese\" in Käse-Eihülle gebacken(160g) mit fruchtiger Tomaten-Basilikumsauce und Pasta",
           "price_ndr": "6,80",
           "price_external": "8,75"
         },
         {
-          "category": "Zum Eintopf: \"gluten- und laktosefrei\"",
+          "category": "Sondersendung",
           "info": "",
-          "name": "Wiener Wurst (50g)",
-          "price_ndr": "1,25",
-          "price_external": "1,60"
+          "name": "Hühnerfrikassee mit feinen Champignons, Erbsen und Spargel, dazu Reis",
+          "price_ndr": "6,80",
+          "price_external": "8,75"
         },
         {
-          "category": "Abspann \"glutenfrei\"",
-          "info": "vegetarisch",
-          "name": "Hausgemachtes Schokomousse .",
-          "price_ndr": "1,45",
-          "price_external": "1,65"
+          "category": "Sondersendung",
+          "info": "",
+          "name": "Acht Rinderhackbällchen in BBQ-Sauce (Knobi), Wedges Potatoes und Cole Slaw-Salat",
+          "price_ndr": "6,80",
+          "price_external": "8,75"
         },
         {
           "category": "Abspann",
@@ -39,32 +53,6 @@
           "name": "Tiramisu (Gelatine)",
           "price_ndr": "1,45",
           "price_external": "1,65"
-        }
-      ]
-    },
-    "Freitag": {
-      "date": "18.12.2026",
-      "items": [
-        {
-          "category": "Studio 1 \"laktose- und glutenfrei\"",
-          "info": "vegan",
-          "name": "\"Dhal Bat\" tibetisches Linsengericht mit viel Gemüse und Reis",
-          "price_ndr": "3,65",
-          "price_external": "5,90"
-        },
-        {
-          "category": "Studio 2",
-          "info": "",
-          "name": "Gebackener Hirtenkäse mit Ofengemüse von Zucchini, Aubergine und Paprika dazu Joghurt-Gurkendip und Fladenbrot",
-          "price_ndr": "5,40",
-          "price_external": "7,50"
-        },
-        {
-          "category": "Studio 3",
-          "info": "",
-          "name": "Seelachsfilet \"Piccata Milanese\" in Käse-Eihülle gebacken mit fruchtiger Tomaten-Basilikumsauce und Pasta",
-          "price_ndr": "6,80",
-          "price_external": "8,75"
         }
       ]
     }
