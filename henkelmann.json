@@ -1,36 +1,36 @@
 {
-  "week": "KARTE VOM 14. — 18. Dezember 2026",
+  "week": "KARTE VOM 21. — 25. Dezember 2026",
   "specials": "Täglich wechselnd: Suppe…10,90 Euro / Salat…10,90 Euro / Aufläufe...ab 10,90 Euro",
   "items": [
     {
       "category": "Montag",
-      "name": "Roastbeef, hausgemachte Remoulade, Röstkartoffeln",
-      "description": "Roastbeef, hausgemachte Remoulade, Röstkartoffeln",
-      "price": "15,90"
+      "name": "Chili con carne mit Reis, creme fraiche, Koriander",
+      "description": "Chili con carne mit Reis, creme fraiche, Koriander",
+      "price": "14,90"
     },
     {
       "category": "Dienstag",
-      "name": "Zürcher Geschnetzeltes vom Kalb, Kartoffelrösti, Gurkensalat",
-      "description": "Zürcher Geschnetzeltes vom Kalb, Kartoffelrösti, Gurkensalat",
-      "price": "16,90"
+      "name": "Chicken Burger mit Krautsalat & gebackenen Kartoffelecken",
+      "description": "Chicken Burger mit Krautsalat & gebackenen Kartoffelecken",
+      "price": "14,90"
     },
     {
       "category": "Mittwoch",
-      "name": "Cordon bleu, Zitronenbutter, Spinat, Kartoffelgratin",
-      "description": "Cordon bleu, Zitronenbutter, Spinat, Kartoffelgratin",
-      "price": "15,90"
+      "name": "Wiener Würstchen mit warmem Kartoffelsalat",
+      "description": "Wiener Würstchen mit warmem Kartoffelsalat",
+      "price": "10,90"
     },
     {
       "category": "Donnerstag",
-      "name": "Veget. Nussbraten, feines Sößchen, Rotkohl, glasierte Kartoffeln",
-      "description": "Veget. Nussbraten, feines Sößchen, Rotkohl, glasierte Kartoffeln",
-      "price": "15,90"
+      "name": "Heilig Abend - geschlossen",
+      "description": "Heilig Abend - geschlossen",
+      "price": ""
     },
     {
       "category": "Freitag",
-      "name": "Japanisch gekochter Rettich, Hühnchenhack, Duftreis, Sesam",
-      "description": "Japanisch gekochter Rettich, Hühnchenhack, Duftreis, Sesam",
-      "price": "14,90"
+      "name": "",
+      "description": "",
+      "price": ""
     }
   ],
   "url": "https://harbecks-henkelmann.de/speiseplan/"
