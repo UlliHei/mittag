@@ -1,18 +1,18 @@
 {
   "items": [
     {
-      "name": "Bunter Salat mit Thunfisch",
-      "description": "Thunfisch I Paprika I Ei I Zwiebel I Kräuterbaguette",
+      "name": "Herzhafter Flammkuchen",
+      "description": "Crème fraîche I Thunfisch I rote Zwiebeln I frischer Rucolasalat",
       "price": "8,90"
     },
     {
-      "name": "Cremige Hähnchen-Pasta",
-      "description": "Hähnchen I Brokkoli I Pasta I Sahnesoße I frische Tomaten I Parmesan",
+      "name": "Spaghetti Toskana",
+      "description": "Spaghetti I mediterranes Gemüse I italienische Kräuter I Parmesan",
       "price": "9,90"
     },
     {
-      "name": "Putengyros-Reispfanne",
-      "description": "Putenfleisch I Reis I hausgemachtes Tzatziki",
+      "name": "Knuspriges Hähnchenschnitzel",
+      "description": "Hähnchenschnitzel I Paprikasoße I Basmatireis",
       "price": "10,90"
     }
   ]
