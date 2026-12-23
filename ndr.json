@@ -2,44 +2,11 @@
   "source": "NDR Kasino Hamburg-Rothenbaum",
   "url": "https://www.ndr.de/speiseplan",
   "days": {
-    "Dienstag": {
-      "date": "22.12.2026",
-      "items": [
-        {
-          "category": "Vorspann",
-          "info": "vegetarisch",
-          "name": "Apfel-Selleriecremesuppe | Teller NDR 3,25 € | Gäste 3,80 €",
-          "price_ndr": "1,60",
-          "price_external": "2,22"
-        },
-        {
-          "category": "Studio 1 \"glutenfrei\"",
-          "info": "vegetarisch",
-          "name": "Rosenkohl mit hausgemachtem Kartoffelpüree",
-          "price_ndr": "3,65",
-          "price_external": "5,90"
-        },
-        {
-          "category": "Studio 3 \"laktosefrei\"",
-          "info": "",
-          "name": "Hähnchenbrust im Knuspermantel (160g) mit Currysauce, Erbsen-Maisgemüse und Reis",
-          "price_ndr": "6,80",
-          "price_external": "8,75"
-        },
-        {
-          "category": "Abspann \"glutenfrei\"",
-          "info": "vegetarisch",
-          "name": "Vanillepudding mit Schokosauce",
-          "price_ndr": "1,45",
-          "price_external": "1,65"
-        }
-      ]
-    },
     "Mittwoch": {
       "date": "23.12.2026",
       "items": [
         {
-          "category": "Studio 1",
+          "category": "Studio 1 \"laktosefrei\"",
           "info": "vegan",
           "name": "\"Pasta al arrabiata\" mit fruchtig-pikanter Tomatensauce, Oliven, Kapern und Knoblauch",
           "price_ndr": "3,65",
@@ -51,6 +18,13 @@
           "name": "Kibbelinge vom Seelachs im Backteig mit Mayonnaisen-Kartoffelsalat",
           "price_ndr": "6,80",
           "price_external": "8,75"
+        },
+        {
+          "category": "Abspann \"glutenfrei\"",
+          "info": "vegetarisch",
+          "name": "Vanillepudding mit Schokosauce",
+          "price_ndr": "1,45",
+          "price_external": "1,65"
         }
       ]
     }
