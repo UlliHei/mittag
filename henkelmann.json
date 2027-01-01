@@ -1,36 +1,36 @@
 {
-  "week": "KARTE VOM 21. — 25. Dezember 2026",
+  "week": "KARTE VOM 04. — 08. Januar 2027",
   "specials": "Täglich wechselnd: Suppe…10,90 Euro / Salat…10,90 Euro / Aufläufe...ab 10,90 Euro",
   "items": [
     {
       "category": "Montag",
-      "name": "Chili con carne mit Reis, creme fraiche, Koriander",
-      "description": "Chili con carne mit Reis, creme fraiche, Koriander",
+      "name": "„Caesar´s salad“ – Hühnerbein, Römersalat, Parmesanhobel, Käsedressing, Croutons",
+      "description": "„Caesar´s salad“ – Hühnerbein, Römersalat, Parmesanhobel, Käsedressing, Croutons",
       "price": "14,90"
     },
     {
       "category": "Dienstag",
-      "name": "Chicken Burger mit Krautsalat & gebackenen Kartoffelecken",
-      "description": "Chicken Burger mit Krautsalat & gebackenen Kartoffelecken",
-      "price": "14,90"
+      "name": "„Bulgogi“ – koreanisches Feuerfleisch (Rind & Huhn), Duftreis, Wokgemüse",
+      "description": "„Bulgogi“ – koreanisches Feuerfleisch (Rind & Huhn), Duftreis, Wokgemüse",
+      "price": "15,90"
     },
     {
       "category": "Mittwoch",
-      "name": "Wiener Würstchen mit warmem Kartoffelsalat",
-      "description": "Wiener Würstchen mit warmem Kartoffelsalat",
-      "price": "10,90"
+      "name": "„Stifado“ – Griech. Rindergulasch mit Zimt, Honig, Schmortomate, Pasta",
+      "description": "„Stifado“ – Griech. Rindergulasch mit Zimt, Honig, Schmortomate, Pasta",
+      "price": "15,90"
     },
     {
       "category": "Donnerstag",
-      "name": "Heilig Abend - geschlossen",
-      "description": "Heilig Abend - geschlossen",
-      "price": ""
+      "name": "Kartoffel-Mangoldcurry, Reis, Möhrensalat, Joghurt, Papadum",
+      "description": "Kartoffel-Mangoldcurry, Reis, Möhrensalat, Joghurt, Papadum",
+      "price": "14,90"
     },
     {
       "category": "Freitag",
-      "name": "",
-      "description": "",
-      "price": ""
+      "name": "Grobe Bratwurst, Rosenkohl mit Speck, Kartoffelpüree",
+      "description": "Grobe Bratwurst, Rosenkohl mit Speck, Kartoffelpüree",
+      "price": "15,90"
     }
   ],
   "url": "https://harbecks-henkelmann.de/speiseplan/"
