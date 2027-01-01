@@ -1,3 +1,53 @@
 {
-  "items": []
+  "items": [
+    {
+      "category": "Montag",
+      "date": "04.01.2027",
+      "name": "Salsa al Peposo Toscano",
+      "description": "geschmortes Rindfleisch in toskanischer Pfeffersauce nach Peposo-Art, dazu Pasta Orecchiette",
+      "price": "14,00 €"
+    },
+    {
+      "category": "Dienstag",
+      "date": "05.01.2027",
+      "name": "Hühnerfrikassee",
+      "description": "mit Spargel, Champignons und Erbsen in milder Sauce, dazu Langkorn-Wildreis",
+      "price": "14,00 €"
+    },
+    {
+      "category": "Mittwoch",
+      "date": "06.01.2027",
+      "name": "Hamburger Spieße „Red Pepper“",
+      "description": "Rindfleischspieße gewürzt mit Paprikaflocken, dazu knusprige Pommes frites und Barbecue-Steak-Sauce",
+      "price": "15,00 €"
+    },
+    {
+      "category": "Donnerstag",
+      "date": "07.01.2027",
+      "name": "Saftiges Hirschgulasch",
+      "description": "mit Champignons und Pfifferlingen in Wacholdersauce, dazu Apfelrotkohl und Spätzle",
+      "price": "14,00 €"
+    },
+    {
+      "category": "Freitag",
+      "date": "08.01.2027",
+      "name": "Gebratenes Seelachsfilet",
+      "description": "mit feinem Linsengemüse und Kartoffelpüree",
+      "price": "14,00 €"
+    },
+    {
+      "category": "Wochen-Highlight",
+      "date": "04.01. bis 08.01.2027",
+      "name": "Huftmedaillons",
+      "description": "saftig gegrillt, mit feinen Pilzen in Rahm und BLOCK HOUSE Brot",
+      "price": "15,00 €"
+    },
+    {
+      "category": "Wochen-Highlight",
+      "date": "04.01. bis 08.01.2027",
+      "name": "Block Burger",
+      "description": "mit herzhaftem Käse überbacken, Pommes frites und Coleslaw Garnitur",
+      "price": "15,00 €"
+    }
+  ]
 }
